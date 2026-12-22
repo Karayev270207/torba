@@ -1,0 +1,35 @@
+{
+ "id": "tt1",
+ "title": "Vertical clip",
+ "duration": 15,
+ "extractor_key": "TikTok",
+ "formats": [
+  {
+   "format_id": "h264_540p",
+   "ext": "mp4",
+   "vcodec": "h264",
+   "acodec": "aac",
+   "width": 576,
+   "height": 1024,
+   "tbr": 900
+  },
+  {
+   "format_id": "h264_720p",
+   "ext": "mp4",
+   "vcodec": "h264",
+   "acodec": "aac",
+   "width": 720,
+   "height": 1280,
+   "tbr": 1500
+  },
+  {
+   "format_id": "bytevc1_1080p",
+   "ext": "mp4",
+   "vcodec": "h265",
+   "acodec": "aac",
+   "width": 1080,
+   "height": 1920,
+   "tbr": 2500
+  }
+ ]
+}

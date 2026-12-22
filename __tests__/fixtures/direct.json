@@ -1,0 +1,8 @@
+{
+ "id": "file",
+ "title": "file",
+ "extractor_key": "Generic",
+ "format_id": "mp4",
+ "ext": "mp4",
+ "url": "https://cdn.example.com/file.mp4"
+}
